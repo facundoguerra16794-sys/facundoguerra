@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Facundo Guerra · Financial Controller</title>
+<meta name="description" content="Facundo Guerra, Certified Accountant and Financial Controller based in Barcelona. 12 years in corporate finance at Allianz, Criteo, BASF, HSBC and Deloitte.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#14213d; --body:#3d4556; --muted:#6b7385; --line:#e3e6ec;
+    --bg:#fbfaf7; --card:#ffffff; --accent:#1f6f5c; --accent-soft:#e6f1ed;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,system-ui,sans-serif;color:var(--body);background:var(--bg);line-height:1.6;font-size:16px}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:960px;margin:0 auto;padding:0 24px}
+
+  nav{position:sticky;top:0;background:rgba(251,250,247,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:10}
+  nav .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+  nav .brand{font-family:Fraunces,serif;font-weight:600;color:var(--ink);font-size:18px}
+  nav ul{display:flex;gap:24px;list-style:none}
+  nav ul a{color:var(--body);font-size:14px;font-weight:500}
+
+  header{padding:96px 0 72px}
+  .eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:600}
+  h1{font-family:Fraunces,serif;font-weight:600;color:var(--ink);font-size:clamp(40px,7vw,64px);line-height:1.05;margin:14px 0 20px}
+  .lead{font-size:19px;max-width:640px}
+  .meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+  .pill{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:14px;color:var(--ink)}
+  .cta{display:flex;gap:12px;margin-top:32px;flex-wrap:wrap}
+  .btn{display:inline-block;padding:12px 22px;border-radius:8px;font-weight:600;font-size:15px}
+  .btn.primary{background:var(--accent);color:#fff}
+  .btn.ghost{border:1px solid var(--ink);color:var(--ink)}
+  .btn:hover{text-decoration:none;opacity:.9}
+
+  section{padding:64px 0;border-top:1px solid var(--line)}
+  h2{font-family:Fraunces,serif;font-weight:600;color:var(--ink);font-size:30px;margin-bottom:28px}
+
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin-top:8px}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
+  .stat b{display:block;font-family:Fraunces,serif;font-size:32px;color:var(--ink);font-weight:600}
+  .stat span{font-size:14px;color:var(--muted)}
+
+  .job{display:grid;grid-template-columns:200px 1fr;gap:28px;padding:28px 0;border-bottom:1px solid var(--line)}
+  .job:last-child{border-bottom:none}
+  .when{font-size:14px;color:var(--muted);font-weight:500}
+  .when .place{display:block;margin-top:4px}
+  .job h3{color:var(--ink);font-size:19px;font-weight:600}
+  .job .co{color:var(--accent);font-weight:600;font-size:15px;margin:2px 0 10px}
+  .job p.sum{margin-bottom:10px}
+  .job ul{padding-left:18px}
+  .job li{margin:5px 0}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+  .tag{background:var(--accent-soft);color:var(--accent);font-size:12.5px;font-weight:500;padding:4px 10px;border-radius:6px}
+
+  .skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+  .skill{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px}
+  .skill h4{color:var(--ink);font-size:16px;margin-bottom:10px}
+
+  .edu h3{color:var(--ink);font-size:18px}
+  .edu p{margin-top:4px}
+
+  footer{padding:64px 0 80px;border-top:1px solid var(--line)}
+  footer .contact{display:flex;flex-direction:column;gap:8px;font-size:17px}
+  .small{font-size:13px;color:var(--muted);margin-top:40px}
+
+  @media (max-width:700px){
+    nav ul{display:none}
+    .job{grid-template-columns:1fr;gap:8px}
+    header{padding:64px 0 48px}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <span class="brand">Facundo Guerra</span>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header>
+  <div class="wrap">
+    <div class="eyebrow">Certified Accountant · Financial Controller</div>
+    <h1>Facundo Guerra</h1>
+    <p class="lead">12 years in corporate finance across financial controlling, budgeting and forecasting, cost control and financial reporting in multinational groups.</p>
+    <div class="meta">
+      <span class="pill">📍 Barcelona, Spain</span>
+      <span class="pill">Spanish (native) · English C1</span>
+      <span class="pill">IFRS · SAP · Workiva · Power BI</span>
+    </div>
+    <div class="cta">
+      <a class="btn primary" href="mailto:facundoguerra16794@gmail.com">Get in touch</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/facundo-guerra-alvarez/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="wrap">
+    <h2>About</h2>
+    <p class="lead">Certified Accountant with experience at Allianz, Criteo, BASF, HSBC and Deloitte. Strong in variance analysis, month-end close, internal controls and finance process improvement, with hands-on automation in Excel VBA, Power BI, SAP and Workiva. Used to partnering with business, FP&amp;A and accounting teams to turn financial data into clear decisions.</p>
+    <div class="stats">
+      <div class="stat"><b>12</b><span>years in corporate finance</span></div>
+      <div class="stat"><b>6</b><span>organisations, incl. NASDAQ-listed Criteo</span></div>
+      <div class="stat"><b>52</b><span>retail stores budgeted and forecast</span></div>
+      <div class="stat"><b>20</b><span>companies audited at Deloitte</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+
+    <div class="job">
+      <div class="when">2025 – Aug 2026<span class="place">Barcelona, Spain</span></div>
+      <div>
+        <h3>Financial Controller</h3>
+        <div class="co">Allianz Technology (Allianz Group) · via iTalenters</div>
+        <p class="sum">Financial controlling for Allianz Technology: budgeting, cost controlling and monthly reporting for Allianz Group entities, plus process improvement and stronger financial controls.</p>
+        <ul>
+          <li>Owned budget control and funding management for the Infrastructure service, ensuring accurate cost allocation.</li>
+          <li>Ran monthly reporting, budget monitoring and variance analysis (budget vs. actuals) for Allianz Group entities.</li>
+          <li>Prepared reconciliations, provisions and financial analyses for month-end close.</li>
+          <li>Partnered with Accounting, FP&amp;A, Tax, Treasury, Actuarial and business teams to keep reporting accurate.</li>
+          <li>Improved budgeting and reporting processes through stronger controls, optimised working papers and Power BI reporting.</li>
+        </ul>
+        <div class="tags"><span class="tag">Budgeting</span><span class="tag">Cost allocation</span><span class="tag">Variance analysis</span><span class="tag">Month-end close</span><span class="tag">Power BI</span></div>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="when">Jul 2024 – 2025<span class="place">Barcelona, Spain</span></div>
+      <div>
+        <h3>Financial Controller (fixed-term)</h3>
+        <div class="co">Criteo</div>
+        <p class="sum">Financial reporting and compliance for two European entities; process improvement, audit coordination and cross-functional work.</p>
+        <ul>
+          <li>Managed monthly and quarterly reporting cycles under IFRS.</li>
+          <li>Coordinated with international teams to align reporting and resolve discrepancies.</li>
+          <li>Handled audit requests and ensured compliance with internal controls.</li>
+          <li>Automated reporting with SAP, Workiva, Excel and Power BI.</li>
+        </ul>
+        <div class="tags"><span class="tag">IFRS</span><span class="tag">Group reporting</span><span class="tag">Audit coordination</span><span class="tag">Workiva</span><span class="tag">SAP</span></div>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="when">2021 – Jan 2024<span class="place">Montevideo, Uruguay</span></div>
+      <div>
+        <h3>Financial Reporting Analyst</h3>
+        <div class="co">BASF</div>
+        <p class="sum">Led financial reporting for three South American entities within BASF's Americas structure.</p>
+        <ul>
+          <li>Prepared and validated financial statements for multiple countries.</li>
+          <li>Worked with local finance teams to explain tax and business-specific variances.</li>
+          <li>Built automation tools with Excel VBA and SAP.</li>
+          <li>Created dashboards and management presentations in Excel and Power BI.</li>
+        </ul>
+        <div class="tags"><span class="tag">Financial statements</span><span class="tag">Multi-country</span><span class="tag">Excel VBA</span><span class="tag">Dashboards</span></div>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="when">2018 – 2021<span class="place">Montevideo, Uruguay</span></div>
+      <div>
+        <h3>Financial Planner</h3>
+        <div class="co">URUFORUS</div>
+        <p class="sum">Budgeting, forecasting and financial planning for 52 retail stores.</p>
+        <ul>
+          <li>Designed and monitored annual budgets.</li>
+          <li>Analysed budget vs. actuals with KPIs.</li>
+          <li>Led forecast meetings with store managers to align forecasts and optimise resources.</li>
+          <li>Developed procedures that improved forecasting accuracy.</li>
+        </ul>
+        <div class="tags"><span class="tag">FP&amp;A</span><span class="tag">Forecasting</span><span class="tag">KPIs</span><span class="tag">Retail</span></div>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="when">2017 – 2018<span class="place">Montevideo, Uruguay</span></div>
+      <div>
+        <h3>Financial Analyst (fixed-term)</h3>
+        <div class="co">HSBC Bank</div>
+        <ul>
+          <li>Submitted monthly financial statements for group consolidation, aligned with UK headquarters.</li>
+          <li>Segmented data in Oracle ERP by business line; maintained KPI dashboards and variance reports.</li>
+        </ul>
+        <div class="tags"><span class="tag">Consolidation</span><span class="tag">Oracle ERP</span><span class="tag">Banking</span></div>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="when">2014 – 2017<span class="place">Montevideo, Uruguay</span></div>
+      <div>
+        <h3>External Auditor</h3>
+        <div class="co">Deloitte S.C.</div>
+        <ul>
+          <li>Audited 20 companies across financial, industrial and commercial sectors: substantive and analytical procedures.</li>
+          <li>Assessed internal controls and recommended improvements; managed several audits and client communication.</li>
+        </ul>
+        <div class="tags"><span class="tag">External audit</span><span class="tag">Internal controls</span><span class="tag">Client management</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>Skills &amp; tools</h2>
+    <div class="skills">
+      <div class="skill"><h4>Controlling &amp; planning</h4><p>Budgeting, forecasting, cost controlling, cost allocation, variance analysis, budget vs. actuals, KPI reporting.</p></div>
+      <div class="skill"><h4>Reporting &amp; accounting</h4><p>IFRS, month-end close, reconciliations, provisions, financial statements, group reporting.</p></div>
+      <div class="skill"><h4>Controls &amp; process</h4><p>Internal controls, audit coordination, finance process improvement and automation.</p></div>
+      <div class="skill"><h4>Tools</h4><p>Excel (advanced, VBA), Power BI, SAP, Oracle ERP, Workiva.</p></div>
+      <div class="skill"><h4>Languages</h4><p>Spanish (native), English (C1).</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="education" class="edu">
+  <div class="wrap">
+    <h2>Education</h2>
+    <h3>Bachelor's Degree in Accounting (Contador Público)</h3>
+    <p>Facultad de Ciencias Económicas y de Administración · 2013 – 2019</p>
+    <p style="margin-top:14px">Ongoing training in IFRS, audit methodologies and financial technologies.</p>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <div class="contact">
+      <a href="mailto:facundoguerra16794@gmail.com">facundoguerra16794@gmail.com</a>
+      <a href="https://www.linkedin.com/in/facundo-guerra-alvarez/" target="_blank" rel="noopener">linkedin.com/in/facundo-guerra-alvarez</a>
+      <span>Barcelona, Spain</span>
+    </div>
+    <p class="small">© 2026 Facundo Guerra</p>
+  </div>
+</footer>
+
+</body>
+</html>
